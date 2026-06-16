@@ -6,6 +6,7 @@ import {
   Search, ChevronDown, ArrowRight,
   BarChart2, Map, FileText, Shuffle, Zap,
   ScanSearch, Monitor, Share2, Braces, Network, ArrowLeftRight, TrendingUp, Sparkles,
+  LucideHeartPulse,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { ThemeToggle } from "./theme-toggle";
@@ -87,7 +88,7 @@ export function Nav() {
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2 shrink-0">
           <div className="w-7 h-7 rounded-md bg-accent flex items-center justify-center">
-            <Search size={14} className="text-white" />
+            <LucideHeartPulse size={14} className="text-white" />
           </div>
           <span className="font-semibold text-base tracking-tight text-foreground">Seolytics</span>
         </Link>

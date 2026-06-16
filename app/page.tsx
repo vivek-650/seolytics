@@ -108,12 +108,9 @@ export default function HomePage() {
             </div>
 
             {/* Heading */}
-            <h1 className="dm-serif text-5xl sm:text-7xl leading-[1.05] mb-6 text-foreground">
-              Analyze &amp; Boost Your
-              <br />
-              <span className="bg-linear-to-r from-blue-400 via-blue-500 to-violet-500 bg-clip-text text-transparent">
-                SEO Rankings
-              </span>
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-medium leading-tight mb-6 text-foreground">
+                Analyze & Boost Your <br />
+                <span className="gradient-text dm-serif">SEO Rankings</span>
             </h1>
 
             {/* Subtitle */}
